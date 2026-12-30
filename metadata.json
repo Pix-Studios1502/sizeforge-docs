@@ -1,0 +1,6 @@
+{
+  "name": "Sizeforge Docs",
+  "description": "Free in-browser document converter to turn images into PDFs, convert between PDF and Word, extract images, and merge, split, compress, rotate, organize, or number PDF pages without uploading files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
